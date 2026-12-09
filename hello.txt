@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Sybau Sybau Sybau Sybau
+=======
+Sybau Sybau
+>>>>>>> parent of d7208d0 (idk idk)
