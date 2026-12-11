@@ -1,2 +1,7 @@
 sybau dev
+<<<<<<< HEAD
 jk
+=======
+
+hhiho
+>>>>>>> monster
